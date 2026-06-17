@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trenly UI Design System Explorer - 49 Paradigms</title>
+    <!-- Google Fonts Imports for various themes -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&family=Press+Start+2P&family=Syne:wght@400;600;700;800&family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Courier+Prime:wght@400;700&family=Outfit:wght@300;400;600;800&family=Orbitron:wght@400;600;800;900&family=Montserrat:wght@300;400;600;700;800&family=Cinzel:wght@400;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <!-- FontAwesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="app-container">
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <div class="sidebar-header">
+                <div class="logo-area">
+                    <i class="fa-solid fa-dumbbell logo-icon"></i>
+                    <div>
+                        <h1>Trenly</h1>
+                        <span class="sub-logo">UI/UX Pro Max Explorer</span>
+                    </div>
+                </div>
+                <div class="search-box">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                    <input type="text" id="theme-search" placeholder="Search 49 styles...">
+                </div>
+                <div class="category-filters">
+                    <button class="filter-btn active" data-filter="all">All</button>
+                    <button class="filter-btn" data-filter="minimal">Minimal</button>
+                    <button class="filter-btn" data-filter="skeuo">Tactile</button>
+                    <button class="filter-btn" data-filter="futuristic">Sci-Fi</button>
+                    <button class="filter-btn" data-filter="experimental">Retro/Art</button>
+                </div>
+            </div>
+            
+            <div class="themes-list-container">
+                <ul class="themes-list" id="themes-list">
+                    <!-- Dynamic themes will be inserted here -->
+                </ul>
+            </div>
+        </aside>
+
+        <!-- Main Workspace -->
+        <main class="workspace">
+            <header class="workspace-header">
+                <div class="active-theme-info">
+                    <span class="theme-number-badge" id="theme-badge">01</span>
+                    <div>
+                        <h2 id="active-theme-name">Minimalism & Swiss Style</h2>
+                        <p id="active-theme-desc">Clean layouts, high readability, and strict grid alignments.</p>
+                    </div>
+                </div>
+                <div class="workspace-actions">
+                    <button id="btn-toggle-grid" class="action-btn" title="Toggle Grid Lines">
+                        <i class="fa-solid fa-grid-2"></i> Grid
+                    </button>
+                    <button id="btn-toggle-mode" class="action-btn" title="Toggle Base Environment">
+                        <i class="fa-solid fa-circle-half-stroke"></i> Contrast
+                    </button>
+                    <button id="btn-copy-css" class="action-btn primary-action">
+                        <i class="fa-solid fa-copy"></i> Export CSS
+                    </button>
+                </div>
+            </header>
+
+            <div class="mockup-area" id="mockup-container">
+                <!-- Device Frame 1: UI Components Screen -->
+                <div class="device-frame" id="device-components">
+                    <div class="device-notch"></div>
+                    <div class="device-screen" id="screen-components">
+                        <div class="screen-header">
+                            <i class="fa-solid fa-signal"></i>
+                            <span class="screen-time">09:41</span>
+                            <i class="fa-solid fa-battery-full"></i>
+                        </div>
+                        
+                        <div class="screen-body">
+                            <div class="screen-title-area">
+                                <h3>UI Component Kit</h3>
+                                <p>Standard elements styled in real-time</p>
+                            </div>
+
+                            <!-- Component List -->
+                            <div class="components-container">
+                                <!-- Search Box -->
+                                <div class="comp-group">
+                                    <label class="comp-label">Search Field</label>
+                                    <div class="theme-search-wrapper">
+                                        <i class="fa-solid fa-magnifying-glass search-field-icon"></i>
+                                        <input type="text" class="theme-search-input" placeholder="Search clients, plans, diets...">
+                                    </div>
+                                </div>
+
+                                <!-- Action Buttons -->
+                                <div class="comp-group">
+                                    <label class="comp-label">Action Buttons</label>
+                                    <div class="button-row">
+                                        <button class="theme-btn btn-primary">Primary Action</button>
+                                        <button class="theme-btn btn-secondary">Secondary Action</button>
+                                    </div>
+                                </div>
+
+                                <!-- Client Card -->
+                                <div class="comp-group">
+                                    <label class="comp-label">Client Card</label>
+                                    <div class="theme-card card-client">
+                                        <div class="card-avatar-wrapper">
+                                            <div class="card-avatar" style="background-image: url('https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&q=80&w=150');"></div>
+                                            <div class="avatar-status status-active"></div>
+                                        </div>
+                                        <div class="card-info">
+                                            <h4>Sophia Martinez</h4>
+                                            <p class="card-sub">Strength Program • Week 4/8</p>
+                                            <div class="progress-bar-container">
+                                                <div class="progress-bar-fill" style="width: 65%;"></div>
+                                            </div>
+                                        </div>
+                                        <div class="card-action">
+                                            <i class="fa-solid fa-chevron-right"></i>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <!-- Trainer Card -->
+                                <div class="comp-group">
+                                    <label class="comp-label">Trainer Card</label>
+                                    <div class="theme-card card-trainer">
+                                        <div class="card-avatar-wrapper">
+                                            <div class="card-avatar" style="background-image: url('https://images.unsplash.com/photo-1568602471122-7832951cc4c5?auto=format&fit=crop&q=80&w=150');"></div>
+                                        </div>
+                                        <div class="card-info">
+                                            <div class="rating-row">
+                                                <i class="fa-solid fa-star star-filled"></i>
+                                                <span>4.9 (42 reviews)</span>
+                                            </div>
+                                            <h4>Coach Alex Mercer</h4>
+                                            <p class="card-sub">Hypertrophy & Rehab Specialist</p>
+                                            <div class="badge-row">
+                                                <span class="theme-badge">Strength</span>
+                                                <span class="theme-badge">Nutrition</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Device Frame 2: Trainer Dashboard Screen -->
+                <div class="device-frame" id="device-dashboard">
+                    <div class="device-notch"></div>
+                    <div class="device-screen" id="screen-dashboard">
+                        <div class="screen-header">
+                            <i class="fa-solid fa-signal"></i>
+                            <span class="screen-time">09:41</span>
+                            <i class="fa-solid fa-battery-full"></i>
+                        </div>
+                        
+                        <div class="screen-body">
+                            <!-- Dashboard Top Bar -->
+                            <div class="dashboard-top-bar">
+                                <div class="trainer-welcome">
+                                    <div class="trainer-header-avatar" style="background-image: url('https://images.unsplash.com/photo-1535713875002-d1d0cf377fde?auto=format&fit=crop&q=80&w=150');"></div>
+                                    <div>
+                                        <span class="welcome-greet">Welcome back,</span>
+                                        <h4 class="trainer-name">Trainer Marcus</h4>
+                                    </div>
+                                </div>
+                                <div class="header-notification">
+                                    <i class="fa-regular fa-bell"></i>
+                                    <span class="badge-dot"></span>
+                                </div>
+                            </div>
+
+                            <!-- Search & Stats Widget -->
+                            <div class="dashboard-stats theme-card">
+                                <div class="stat-item">
+                                    <span class="stat-val">12</span>
+                                    <span class="stat-lbl">Active Clients</span>
+                                </div>
+                                <div class="stat-divider"></div>
+                                <div class="stat-item">
+                                    <span class="stat-val">84%</span>
+                                    <span class="stat-lbl">Adherence</span>
+                                </div>
+                                <div class="stat-divider"></div>
+                                <div class="stat-item">
+                                    <span class="stat-val">6</span>
+                                    <span class="stat-lbl">Sessions Today</span>
+                                </div>
+                            </div>
+
+                            <!-- My Clients Grid/Section -->
+                            <div class="dashboard-section">
+                                <div class="section-header">
+                                    <h5>Active Clients</h5>
+                                    <a href="#" class="section-link">View All</a>
+                                </div>
+                                <div class="horizontal-client-list">
+                                    <!-- Mini Client Card 1 -->
+                                    <div class="theme-card client-mini">
+                                        <div class="mini-avatar" style="background-image: url('https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&q=80&w=100');"></div>
+                                        <span class="mini-name">Elena R.</span>
+                                        <span class="mini-status active">Active</span>
+                                    </div>
+                                    <!-- Mini Client Card 2 -->
+                                    <div class="theme-card client-mini">
+                                        <div class="mini-avatar" style="background-image: url('https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&q=80&w=100');"></div>
+                                        <span class="mini-name">David K.</span>
+                                        <span class="mini-status warning">Missed</span>
+                                    </div>
+                                    <!-- Mini Client Card 3 -->
+                                    <div class="theme-card client-mini">
+                                        <div class="mini-avatar" style="background-image: url('https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&q=80&w=100');"></div>
+                                        <span class="mini-name">Jessica W.</span>
+                                        <span class="mini-status active">Active</span>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Create Workout Plan Section -->
+                            <div class="dashboard-section plan-builder-section">
+                                <div class="section-header">
+                                    <h5>Quick Plan Builder</h5>
+                                </div>
+                                <div class="theme-card plan-builder-card">
+                                    <div class="plan-form">
+                                        <div class="form-row">
+                                            <div class="form-field">
+                                                <label>Target Client</label>
+                                                <div class="theme-select-wrapper">
+                                                    <select class="theme-select">
+                                                        <option>Elena Rostova</option>
+                                                        <option>David Kovac</option>
+                                                        <option>Jessica White</option>
+                                                    </select>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="form-row split">
+                                            <div class="form-field">
+                                                <label>Duration</label>
+                                                <div class="theme-select-wrapper">
+                                                    <select class="theme-select">
+                                                        <option>4 Weeks</option>
+                                                        <option>8 Weeks</option>
+                                                        <option>12 Weeks</option>
+                                                    </select>
+                                                </div>
+                                            </div>
+                                            <div class="form-field">
+                                                <label>Focus</label>
+                                                <div class="theme-select-wrapper">
+                                                    <select class="theme-select">
+                                                        <option>Hypertrophy</option>
+                                                        <option>Fat Loss</option>
+                                                        <option>Stamina</option>
+                                                    </select>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <button class="theme-btn btn-primary build-plan-btn">
+                                            <i class="fa-solid fa-plus-circle"></i> Generate Workout Plan
+                                        </button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Bottom Navigation Tab Bar -->
+                        <nav class="theme-tab-bar">
+                            <a href="#" class="tab-item active">
+                                <i class="fa-solid fa-house-chimney"></i>
+                                <span class="tab-label">Home</span>
+                            </a>
+                            <a href="#" class="tab-item">
+                                <i class="fa-solid fa-users"></i>
+                                <span class="tab-label">Clients</span>
+                            </a>
+                            <a href="#" class="tab-item">
+                                <i class="fa-solid fa-calendar-days"></i>
+                                <span class="tab-label">Schedule</span>
+                            </a>
+                            <a href="#" class="tab-item">
+                                <i class="fa-solid fa-gear"></i>
+                                <span class="tab-label">Settings</span>
+                            </a>
+                        </nav>
+                    </div>
+                </div>
+            </div>
+        </main>
+
+        <!-- Right Configuration and Export Inspector -->
+        <section class="inspector">
+            <div class="inspector-section">
+                <h3>Design System Profile</h3>
+                <div class="profile-meta">
+                    <div class="meta-row">
+                        <span class="meta-key">Aesthetic Paradigm</span>
+                        <span class="meta-val" id="inspector-name">Minimalism & Swiss</span>
+                    </div>
+                    <div class="meta-row">
+                        <span class="meta-key">Visual Weight</span>
+                        <span class="meta-val" id="inspector-weight">Light / Ultra Balanced</span>
+                    </div>
+                    <div class="meta-row">
+                        <span class="meta-key">UX Psychology</span>
+                        <span class="meta-val" id="inspector-ux">Clarity, focus, efficiency</span>
+                    </div>
+                    <div class="meta-row">
+                        <span class="meta-key">Best Suited For</span>
+                        <span class="meta-val" id="inspector-use">Enterprise, high density data</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="inspector-section">
+                <h3>Layout & Colors</h3>
+                <div class="color-swatches" id="color-swatches">
+                    <!-- Swatches will be generated by JS -->
+                </div>
+            </div>
+
+            <div class="inspector-section flex-grow">
+                <div class="section-tabs-header">
+                    <button class="tab-selector active" data-tab="css">CSS Tokens</button>
+                    <button class="tab-selector" data-tab="tail">React Native / Wind</button>
+                </div>
+                <div class="code-editor-wrapper">
+                    <pre class="code-display active" id="code-css">
+/* CSS variables will be populated here */
+                    </pre>
+                    <pre class="code-display" id="code-tail">
+/* React Native NativeWind theme tokens will be populated here */
+                    </pre>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- Export Modal -->
+    <div class="modal-overlay" id="export-modal">
+        <div class="modal-card">
+            <div class="modal-header">
+                <h3>Export Theme Package</h3>
+                <button class="modal-close" id="modal-close-btn">&times;</button>
+            </div>
+            <div class="modal-body">
+                <p>Add these variables to your mobile application layout. Standard React Native Tailwind / NativeWind variables mapping:</p>
+                <textarea id="modal-code-area" readonly></textarea>
+            </div>
+            <div class="modal-footer">
+                <button class="theme-btn btn-secondary" id="modal-copy-btn">Copy to Clipboard</button>
+                <button class="theme-btn btn-primary" id="modal-download-btn">Download JSON</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
